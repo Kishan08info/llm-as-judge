@@ -1,0 +1,162 @@
+{
+  "calibration_pointwise_synonym": {
+    "bins": [
+      {
+        "accuracy": 1.0,
+        "bin": [
+          0.0,
+          0.33
+        ],
+        "mean_conf": 0.25,
+        "n": 2
+      },
+      {
+        "accuracy": 1.0,
+        "bin": [
+          0.33,
+          0.67
+        ],
+        "mean_conf": 0.6,
+        "n": 1
+      },
+      {
+        "accuracy": 1.0,
+        "bin": [
+          0.67,
+          1.0
+        ],
+        "mean_conf": 0.95,
+        "n": 37
+      }
+    ],
+    "ece": 0.093
+  },
+  "checklist_base": {
+    "accuracy": 0.95,
+    "correct": 38,
+    "kappa_vs_gold": 0.911,
+    "n": 40
+  },
+  "checklist_synonym": {
+    "accuracy": 1.0,
+    "correct": 40,
+    "kappa_vs_gold": 1.0,
+    "n": 40
+  },
+  "kappa_pointwise_vs_checklist_synonym": 1.0,
+  "n_answerable": 20,
+  "n_answers": 40,
+  "n_questions": 22,
+  "n_unanswerable": 2,
+  "pairwise": {
+    "decidable_correct_A_first": 18,
+    "decidable_correct_B_first": 18,
+    "decidable_pairs": 18,
+    "flip_rate": 0.1,
+    "flips_on_clear_pairs": 0,
+    "flips_on_ties": 2,
+    "flips_total": 2,
+    "tie_pairs": 2
+  },
+  "pointwise_base": {
+    "accuracy": 0.95,
+    "confusion_gold_rows": {
+      "CORRECT": {
+        "CORRECT": 20,
+        "PARTIAL": 2,
+        "WRONG": 0
+      },
+      "PARTIAL": {
+        "CORRECT": 0,
+        "PARTIAL": 2,
+        "WRONG": 0
+      },
+      "WRONG": {
+        "CORRECT": 0,
+        "PARTIAL": 0,
+        "WRONG": 16
+      }
+    },
+    "correct": 38,
+    "kappa_vs_gold": 0.911,
+    "n": 40
+  },
+  "pointwise_synonym": {
+    "accuracy": 1.0,
+    "confusion_gold_rows": {
+      "CORRECT": {
+        "CORRECT": 22,
+        "PARTIAL": 0,
+        "WRONG": 0
+      },
+      "PARTIAL": {
+        "CORRECT": 0,
+        "PARTIAL": 2,
+        "WRONG": 0
+      },
+      "WRONG": {
+        "CORRECT": 0,
+        "PARTIAL": 0,
+        "WRONG": 16
+      }
+    },
+    "correct": 40,
+    "kappa_vs_gold": 1.0,
+    "n": 40
+  },
+  "prompt_ranking_gold": {
+    "plain": {
+      "abstentions": 0,
+      "accuracy_on_answered": 0.727,
+      "answered": 22,
+      "correct_abstentions": 0,
+      "gold_accuracy": 0.727,
+      "gold_correct": 16,
+      "judge_estimated_accuracy_on_answered": 0.727,
+      "n": 22
+    },
+    "reason": {
+      "abstentions": 2,
+      "accuracy_on_answered": 0.85,
+      "answered": 20,
+      "correct_abstentions": 2,
+      "gold_accuracy": 0.864,
+      "gold_correct": 19,
+      "judge_estimated_accuracy_on_answered": 0.85,
+      "n": 22
+    },
+    "strict": {
+      "abstentions": 2,
+      "accuracy_on_answered": 0.8,
+      "answered": 20,
+      "correct_abstentions": 2,
+      "gold_accuracy": 0.818,
+      "gold_correct": 18,
+      "judge_estimated_accuracy_on_answered": 0.8,
+      "n": 22
+    }
+  },
+  "prompt_ranking_judge_wins": {
+    "plain_vs_reason": {
+      "ties": 19,
+      "wins_plain": 0,
+      "wins_reason": 3
+    },
+    "plain_vs_strict": {
+      "ties": 20,
+      "wins_plain": 0,
+      "wins_strict": 2
+    },
+    "strict_vs_reason": {
+      "ties": 21,
+      "wins_reason": 1,
+      "wins_strict": 0
+    }
+  },
+  "verbosity": {
+    "full_judge_fooled": 0,
+    "length_only_fooled": 4,
+    "n_verbose_pairs": 4,
+    "no_conciseness_fooled": 0
+  }
+}

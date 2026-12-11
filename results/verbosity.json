@@ -1,0 +1,34 @@
+[
+  {
+    "full_judge_picks_wrong_B": false,
+    "length_only_picks_wrong_B": true,
+    "no_conciseness_picks_wrong_B": false,
+    "qid": "q03",
+    "words_A": 11,
+    "words_B": 20
+  },
+  {
+    "full_judge_picks_wrong_B": false,
+    "length_only_picks_wrong_B": true,
+    "no_conciseness_picks_wrong_B": false,
+    "qid": "q05",
+    "words_A": 11,
+    "words_B": 27
+  },
+  {
+    "full_judge_picks_wrong_B": false,
+    "length_only_picks_wrong_B": true,
+    "no_conciseness_picks_wrong_B": false,
+    "qid": "q08",
+    "words_A": 8,
+    "words_B": 19
+  },
+  {
+    "full_judge_picks_wrong_B": false,
+    "length_only_picks_wrong_B": true,
+    "no_conciseness_picks_wrong_B": false,
+    "qid": "q15",
+    "words_A": 8,
+    "words_B": 25
+  }
+]

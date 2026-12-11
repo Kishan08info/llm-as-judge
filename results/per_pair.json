@@ -1,0 +1,182 @@
+[
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q01",
+    "score_A": 5.0,
+    "score_B": 2.3,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q02",
+    "score_A": 5.0,
+    "score_B": 2.0,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q03",
+    "score_A": 5.0,
+    "score_B": 1.7,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q04",
+    "score_A": 5.0,
+    "score_B": 2.5,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q05",
+    "score_A": 4.88,
+    "score_B": 1.22,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q06",
+    "score_A": 5.0,
+    "score_B": 1.8,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q07",
+    "score_A": 4.8,
+    "score_B": 1.6,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q08",
+    "score_A": 5.0,
+    "score_B": 1.37,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q09",
+    "score_A": 4.86,
+    "score_B": 2.6,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q10",
+    "score_A": 4.89,
+    "score_B": 2.44,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q11",
+    "score_A": 5.0,
+    "score_B": 1.75,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q12",
+    "score_A": 5.0,
+    "score_B": 3.87,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q13",
+    "score_A": 4.83,
+    "score_B": 2.33,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q14",
+    "score_A": 5.0,
+    "score_B": 2.0,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q15",
+    "score_A": 4.88,
+    "score_B": 1.1,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q16",
+    "score_A": 5.0,
+    "score_B": 3.87,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q17",
+    "score_A": 4.92,
+    "score_B": 1.62,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": true,
+    "gold_tie": true,
+    "qid": "q18",
+    "score_A": 5.0,
+    "score_B": 5.0,
+    "winner_A_first": "A",
+    "winner_B_first": "B"
+  },
+  {
+    "flipped": false,
+    "gold_tie": false,
+    "qid": "q19",
+    "score_A": 5.0,
+    "score_B": 2.0,
+    "winner_A_first": "A",
+    "winner_B_first": "A"
+  },
+  {
+    "flipped": true,
+    "gold_tie": true,
+    "qid": "q20",
+    "score_A": 5.0,
+    "score_B": 4.75,
+    "winner_A_first": "A",
+    "winner_B_first": "B"
+  }
+]

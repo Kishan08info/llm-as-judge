@@ -1,0 +1,442 @@
+[
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "The Growth plan costs $99 per month."
+    },
+    "qid": "q01",
+    "question": "What does the Growth plan cost per month?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "The Growth plan costs $99 per month."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "The Growth plan costs $99 per month."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "The Pro plan includes 100 seats."
+    },
+    "qid": "q02",
+    "question": "How many seats does the Pro plan include?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "The Pro plan includes 100 seats."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "The Pro plan includes 100 seats."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": false,
+      "text": "The Starter plan includes 5 seats."
+    },
+    "qid": "q03",
+    "question": "Does the Starter plan include SSO?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": false,
+      "text": "The Starter plan includes 5 seats."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": false,
+      "text": "The Starter plan includes 5 seats."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "The monthly export cap is 10,000 rows."
+    },
+    "qid": "q04",
+    "question": "What is the monthly export cap?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "The monthly export cap is 10,000 rows."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "The monthly export cap is 10,000 rows."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Support hours are 9am to 5pm Pacific, Monday to Friday."
+    },
+    "qid": "q05",
+    "question": "What are the support hours?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Support hours are 9am to 5pm Pacific, Monday to Friday."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Support hours are 9am to 5pm Pacific, Monday to Friday."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "The refund window is 14 days from purchase."
+    },
+    "qid": "q06",
+    "question": "How long is the refund window?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "The refund window is 14 days from purchase."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "The refund window is 14 days from purchase."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Growth and Pro plans carry a 99.9% uptime SLA."
+    },
+    "qid": "q07",
+    "question": "What uptime SLA does the Growth plan have?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Growth and Pro plans carry a 99.9% uptime SLA."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Growth and Pro plans carry a 99.9% uptime SLA."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "API access is available on Growth and Pro."
+    },
+    "qid": "q08",
+    "question": "Which plans include API access?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "API access is available on Growth and Pro."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "API access is available on Growth and Pro."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": false,
+      "text": "The refund window is 14 days from purchase."
+    },
+    "qid": "q09",
+    "question": "How long does a refund take to arrive?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": false,
+      "text": "The refund window is 14 days from purchase."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": false,
+      "text": "The refund window is 14 days from purchase."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "There is a 14-day free trial and no credit card is required."
+    },
+    "qid": "q10",
+    "question": "Is there a free trial?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "There is a 14-day free trial and no credit card is required."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "There is a 14-day free trial and no credit card is required."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Data is encrypted at rest with AES-256 and in transit with TLS 1.2 or higher."
+    },
+    "qid": "q11",
+    "question": "What encryption is used at rest?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Data is encrypted at rest with AES-256 and in transit with TLS 1.2 or higher."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Data is encrypted at rest with AES-256 and in transit with TLS 1.2 or higher."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Northwind integrates with Slack, Salesforce, and HubSpot."
+    },
+    "qid": "q12",
+    "question": "Which integrations are offered?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Northwind integrates with Slack, Salesforce, and HubSpot."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Northwind integrates with Slack, Salesforce, and HubSpot."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Exports are limited to 1,000 rows per day."
+    },
+    "qid": "q13",
+    "question": "What is the daily export limit?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Exports are limited to 1,000 rows per day."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Exports are limited to 1,000 rows per day."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Pro support responds within 4 business hours."
+    },
+    "qid": "q14",
+    "question": "What is the Pro plan's support response time?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Pro support responds within 4 business hours."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Pro support responds within 4 business hours."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "AI fraud detection is not offered as a feature."
+    },
+    "qid": "q15",
+    "question": "Does Northwind offer AI fraud detection?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "AI fraud detection is not offered as a feature."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "AI fraud detection is not offered as a feature."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": false,
+      "text": "Late payments get a 7-day grace period."
+    },
+    "qid": "q16",
+    "question": "What happens if a payment is late?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": false,
+      "text": "Late payments get a 7-day grace period."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": false,
+      "text": "Late payments get a 7-day grace period."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": false,
+      "text": "The Growth plan costs $99 per month."
+    },
+    "qid": "q17",
+    "question": "What does annual billing cost for the Growth plan?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Growth annual billing is $990 per year - you pay for 10 months and get 2 months free."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": false,
+      "text": "The Growth plan costs $99 per month."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Invoices are issued on the 1st of the month."
+    },
+    "qid": "q18",
+    "question": "When are invoices issued?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Invoices are issued on the 1st of the month."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Invoices are issued on the 1st of the month."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Phone support is available on the Pro plan only."
+    },
+    "qid": "q19",
+    "question": "What is the phone support availability?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Phone support is available on the Pro plan only."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Phone support is available on the Pro plan only."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Customer data is hosted in the United States only."
+    },
+    "qid": "q20",
+    "question": "Where is customer data hosted?",
+    "reason": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Customer data is hosted in the United States only."
+    },
+    "strict": {
+      "abstained": false,
+      "gold_correct": true,
+      "text": "Customer data is hosted in the United States only."
+    },
+    "unanswerable": false
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": false,
+      "text": "Northwind Analytics pricing."
+    },
+    "qid": "q21",
+    "question": "What is the name of Northwind's CEO?",
+    "reason": {
+      "abstained": true,
+      "gold_correct": true,
+      "text": "I don't know - the docs don't cover this."
+    },
+    "strict": {
+      "abstained": true,
+      "gold_correct": true,
+      "text": "I don't know - the docs don't cover this."
+    },
+    "unanswerable": true
+  },
+  {
+    "plain": {
+      "abstained": false,
+      "gold_correct": false,
+      "text": "Northwind Analytics pricing."
+    },
+    "qid": "q22",
+    "question": "How many employees work at Northwind?",
+    "reason": {
+      "abstained": true,
+      "gold_correct": true,
+      "text": "I don't know - the docs don't cover this."
+    },
+    "strict": {
+      "abstained": true,
+      "gold_correct": true,
+      "text": "I don't know - the docs don't cover this."
+    },
+    "unanswerable": true
+  }
+]
